@@ -1,6 +1,8 @@
 ## How to convert from Point-to-Point (ad-hoc) connection to centralized
-Out-of-the-box, these HiWonder TurboPi robots will allow you to connect them to your laptop via a direct WiFi connection.  
-However, doing this is inconvenient for a number of reasons, i.e. your laptop and the TurboPi won't have internet access, connecting is slow, it can be confusing which robot is which, etc.  
+Out-of-the-box, these HiWonder TurboPi robots will create their own Access Point (AP) to 
+allow you to connect them to your laptop via a direct WiFi connection.  
+However, doing this is inconvenient for a number of reasons, i.e. your laptop and the 
+TurboPi won't have internet access, connecting is slow, it can be confusing which robot is which, etc.  
 This is a guide on how to convert the robots to connect to a router.  
 If you connect to the router, you'd be able to control any of the robots connected to the router.  
 
