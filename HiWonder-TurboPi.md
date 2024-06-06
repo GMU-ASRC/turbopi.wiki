@@ -6,4 +6,4 @@
 
 ## How-to guides:
 
-* [Switching from Direct Connection mode to Centralized Router/AP Mode](Disabling HiWonder TurboPi WiFi Access Point)
+* [[Switching from Direct Connection mode to Centralized Router/AP Mode|Disabling HiWonder TurboPi WiFi Access Point]]
