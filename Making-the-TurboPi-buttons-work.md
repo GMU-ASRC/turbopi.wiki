@@ -13,25 +13,25 @@ The button in question is **Button 2** unless otherwise noted.
 ### Starting programs:
 All programs started using the buttons have sudo (root) powers.  
 
-**1c:** Start `~/program1.sh`  
-**2c:** Start `~/program2.sh`  
-**5c:** Start `~/program5.sh`  
-**6c:** Start `~/program6.sh`  
+* **1c:** Start `~/program1.sh`  
+* **2c:** Start `~/program2.sh`  
+* **5c:** Start `~/program5.sh`  
+* **6c:** Start `~/program6.sh`  
 
 ### Stopping programs:
 Holding the button will only stop programs if they register themselves with buttonman. See How to register a program with buttonman for more information.  
-**1H:** Stop all programs registered with buttonman  
-**2H:** Stop all programs registered with buttonman, then stop the motors, buzzer, and lights  
-**Flip the power switch** to cut power immediately.  
+* **1H:** Stop all programs registered with buttonman  
+* **2H:** Stop all programs registered with buttonman, then stop the motors, buzzer, and lights  
+* **Flip the power switch** to cut power immediately.  
 
 ### Wifi:
 The TurboPi comes by default in direct connection AP mode, but if you follow the instructions in [[Disabling HiWonder TurboPi WiFi Access Point]], buttonman can enable or disable this feature.  
-**4c:** Stop the robot's AP and restart the wifi service.  
-**4H:** Cut the robot's wifi connection and switch to direct connection mode (the robot starts its AP)  
+* **4c:** Stop the robot's AP and restart the wifi service.  
+* **4H:** Cut the robot's wifi connection and switch to direct connection mode (the robot starts its AP)  
 
 ## Other:
-**3c:** Run the battery check program. **1c** on _either button_ to exit at any point.  
-**3H:** Run the servo test program in `/home/pi/boot/hardware_test.py`. **1H** on _button 2_ to exit as usual.  
+* **3c:** Run the battery check program. **1c** on _either button_ to exit at any point.  
+* **3H:** Run the servo test program in `/home/pi/boot/hardware_test.py`. **1H** on _button 2_ to exit as usual.  
 
 # Installing buttonman.py
 The boot folder needs to be placed like so: `/home/pi/boot/`  
