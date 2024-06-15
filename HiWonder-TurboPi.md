@@ -7,3 +7,4 @@
 ## How-to guides:
 
 * [[Switching from Direct Connection mode to Centralized Router/AP Mode|Disabling HiWonder TurboPi WiFi Access Point]]
+* [[The buttons on the board|Making the TurboPi buttons work]]
