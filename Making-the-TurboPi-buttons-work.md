@@ -12,11 +12,18 @@ The button in question is **Button 2** unless otherwise noted.
 
 ### Starting programs:
 All programs started using the buttons have sudo (root) powers.  
+Note that, with the exception of the battery check program, buttonman will start the program and leave it running. If you're not careful, you could have more than one program running at a time...  
 
 * **1c:** Start `~/program1.sh`  
 * **2c:** Start `~/program2.sh`  
 * **5c:** Start `~/program5.sh`  
 * **6c:** Start `~/program6.sh`  
+
+These files should reside in the `/home/pi/` directory. Here's an example of such a file that starts a python program:  
+```bash
+#!/bin/bash
+python /home/pi/milling_controller.py --startpaused
+```
 
 ### Stopping programs:
 Holding the button will only stop programs if they register themselves with buttonman. See How to register a program with buttonman for more information.  
@@ -31,16 +38,18 @@ The TurboPi comes by default in direct connection AP mode, but if you follow the
 
 ### Other:
 * **3c:** Run the battery check program. **1c** on _either button_ to exit at any point.  
-* **3H:** Run the servo test program in `/home/pi/boot/hardware_test.py`. **1H** on _button 2_ to exit as usual.  
 Buttonman comes with a battery check program. It will beep/flash the single-cell average battery voltage. So 7.0 volts would be 3 flashes, a pause, then 5 flashes. The number 0 is denoted by a faster-than-usual flash.
+* **3H:** Run the servo test program in `/home/pi/boot/hardware_test.py`. **1H** on _button 2_ to exit as usual.  
+HiWonder's servo test program can be started using this sequence.
 
 # Installing buttonman.py
-The boot folder needs to be placed like so: `/home/pi/boot/`  
+The [boot folder](https://github.com/kenblu24/GMU-ASRC/tree/main/hiwonder/turbopi/pi/boot) needs to be placed like so: `/home/pi/boot/`  
+For instructions on how to do this, see [[Moving files to the TurboPi]]
 
 The script needs to be installed as a service to work.  
 You also need to have `psutil` and `python-statemachine` installed.  
 You can do this with the following script:  
-```sh
+```bash
 cd /home/pi/boot
 chmod 766 install_buttonman.sh
 sudo ./install_buttonman.sh
