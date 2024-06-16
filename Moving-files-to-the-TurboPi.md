@@ -34,7 +34,16 @@ Either way, the code that belongs on the Pi itself resides in `GMU-ASRC/hiwonder
 ## Step 2:
 There are a couple methods you can use to move code to the TurboPi:
 * Remoting in using RealVNC Viewer or other Remote Desktop apps and copy/pasting code for each file
-* Syncing the directories using a GUI app such as WinSCP (Windows) or Cyberduck (Windows or Mac)
+* Syncing the directories using a GUI app such as [**WinSCP**](https://winscp.net/eng/download.php) (Windows) or [**Cyberduck**](https://cyberduck.io/) (Windows or Mac)
 
-The idea is to replicate the file tree of everything in `GMU-ASRC/hiwonder/turbopi/pi/` (from your computer) to `/home/pi/` on the Pi.  
-Because there are multiple methods of doing this, it is probably
+The idea is to **replicate the file tree** of everything in `GMU-ASRC/hiwonder/turbopi/pi/` (from **your computer**) **to** `/home/pi/` on the **Pi**.  
+Because there are multiple methods of doing this and since it is easy for something to go wrong, **ask one of us to help** guide you using your preferred method.
+
+
+**!! Be aware!**
+If you're using a method of automatically syncing from your computer to the Pi, beware of time differences: The Pi image was created by HiWonder in China, so the time zone on the Pi is different. Many file syncing programs use the file modification date as syncing criteria, so this time zone may cause issues.  
+We can resolve this by changing the localization time. You can do this by using the `sudo raspi-config`, which is mostly self-explanatory.  
+[Related StackExchange post (not recommended for most people)](https://raspberrypi.stackexchange.com/questions/87164/setting-timezone-non-interactively)  
+Additionally, the Pi has no real-time clock, so as soon as the robot loses power, it stops counting the seconds going by.  
+This can partially be resolved by connecting the Pi to the internet once it's powered on, which *should* allow the Pi to sync with a time server.  
+But be aware that sometimes the time can still get out-of-sync.
