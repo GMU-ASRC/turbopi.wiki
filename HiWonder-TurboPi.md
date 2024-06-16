@@ -4,6 +4,9 @@
 [Assembly Video](https://www.youtube.com/playlist?list=PLFbzd0m6AcmLzo53o2Tsa20BS350rWGMj)  
 [App links](https://www.hiwonder.com.cn/download/foreignSofts?get_app=1) | [iOS direct link](https://apps.apple.com/cn/app/wonderpi/id1477946178) |  [Android direct link](https://play.google.com/store/apps/details?id=com.Wonder.Pi)  
 
+## Other resources
+* [**VNC Viewer by RealVNC**](https://www.realvnc.com/en/connect/download/viewer/)
+
 ## How-to guides:
 
 * [[Switching from Direct Connection mode to Centralized Router/AP Mode|Disabling HiWonder TurboPi WiFi Access Point]]
