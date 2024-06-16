@@ -57,3 +57,18 @@ sys.path.append('/home/pi/boot/')
 import buttonman as buttonman
 buttonman.TaskManager.register_stoppable()
 ```
+
+If your application uses motors, you may want to do some cleanup before your application gets terminated.  
+Otherwise, buttonman will terminate (ask nicely) or force kill your program, and the motors might keep running forever...  
+You may wish to wrap your application logic in a try/except block like so:
+```Python3
+def emergency_stop():
+    chassis.set_velocity(0, 0, 0)
+
+while True:
+    try:
+        main_loop()
+    except BaseException as err:
+        emergency_stop()
+        raise
+```
