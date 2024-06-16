@@ -33,7 +33,7 @@ Either way, the code that belongs on the Pi itself resides in `GMU-ASRC/hiwonder
 
 ## Step 2:
 There are a couple methods you can use to move code to the TurboPi:
-* Remoting in using RealVNC Viewer or other Remote Desktop apps and copy/pasting code for each file
+* Remoting in using [**RealVNC Viewer**](https://www.realvnc.com/en/connect/download/viewer/) or other Remote Desktop apps and copy/pasting code for each file
 * Syncing the directories using a GUI app such as [**WinSCP**](https://winscp.net/eng/download.php) (Windows) or [**Cyberduck**](https://cyberduck.io/) (Windows or Mac)
 
 The idea is to **replicate the file tree** of everything in `GMU-ASRC/hiwonder/turbopi/pi/` (from **your computer**) **to** `/home/pi/` on the **Pi**.  
