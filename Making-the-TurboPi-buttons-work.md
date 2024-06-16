@@ -29,9 +29,10 @@ The TurboPi comes by default in direct connection AP mode, but if you follow the
 * **4c:** Stop the robot's AP and restart the wifi service.  
 * **4H:** Cut the robot's wifi connection and switch to direct connection mode (the robot starts its AP)  
 
-## Other:
+### Other:
 * **3c:** Run the battery check program. **1c** on _either button_ to exit at any point.  
 * **3H:** Run the servo test program in `/home/pi/boot/hardware_test.py`. **1H** on _button 2_ to exit as usual.  
+Buttonman comes with a battery check program. It will beep/flash the single-cell average battery voltage. So 7.0 volts would be 3 flashes, a pause, then 5 flashes. The number 0 is denoted by a faster-than-usual flash.
 
 # Installing buttonman.py
 The boot folder needs to be placed like so: `/home/pi/boot/`  
@@ -71,4 +72,14 @@ while True:
     except BaseException as err:
         emergency_stop()
         raise
+```  
+Or perhaps you may wish to intercept the interrupt or termination signal:
+```Python3
+def signal_handler(sig, handler):
+    chassis.set_velocity(0, 0, 0)
+    sys.exit()  # exit the python script immediately
+
+signal.signal(signal.SIGINT, signal_handler)  # signal.SIGINT is for keyboard interrupts (CTRL + C)
+signal.signal(signal.SIGTERM, signal_handler)  # signal.SIGTERM is for terminate signals (buttonman sends these first)
 ```
+If your program stops responding (i.e. gets stuck in a loop), buttonman will force-kill it after ten seconds. Kill commands can't be intercepted, so you can't run cleanup code in this case. Avoid this.
