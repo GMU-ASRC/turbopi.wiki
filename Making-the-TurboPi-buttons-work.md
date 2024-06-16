@@ -26,7 +26,7 @@ python /home/pi/milling_controller.py --startpaused
 ```
 
 ### Stopping programs:
-Holding the button will only stop programs if they register themselves with buttonman. See How to register a program with buttonman for more information.  
+Holding the button will only stop programs if they register themselves with buttonman. See [[How to register a program with buttonman|Making the TurboPi buttons work#Registering a program with buttonman]] for more information.  
 * **1H:** Stop all programs registered with buttonman  
 * **2H:** Stop all programs registered with buttonman, then stop the motors, buzzer, and lights  
 * **Flip the power switch** to cut power immediately.  
