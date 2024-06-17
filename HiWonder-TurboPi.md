@@ -12,3 +12,4 @@
 * [[Switching from Direct Connection mode to Centralized Router/AP Mode|Disabling HiWonder TurboPi WiFi Access Point]]
 * [[Moving files to the TurboPi]]
 * [[The buttons on the board|Making the TurboPi buttons work]]
+* [[Configuring Camera and Servos]]
