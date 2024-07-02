@@ -28,7 +28,7 @@ If someone has changed a git-managed file, you will see this:
 > error: Your local changes to the following files would be overwritten by merge:
 > 	...
 > Please commit your changes or stash them before you merge.
-Aborting
+> Aborting
 ```
 
 to override this, you can do
