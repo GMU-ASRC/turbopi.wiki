@@ -18,6 +18,13 @@ You will need my Personal Access Token (PAT) to download caspyan.
 
 ## Updating code from Github
 
+To move to a different branch, run
+```console
+git fetch --all
+git switch main
+```
+where `main` is the name of the branch you want to be on.
+
 To update the Pi with code from Github, first run
 ```console
 git pull
