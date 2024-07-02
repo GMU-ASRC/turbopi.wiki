@@ -15,3 +15,25 @@ To install caspyan, you can run:
 git submodule update --init --recursive
 ```
 You will need my Personal Access Token (PAT) to download caspyan.
+
+## Updating code from Github
+
+To update the Pi with code from Github, first run
+```console
+git pull
+```
+
+If someone has changed a git-managed file, you will see this: 
+```console
+> error: Your local changes to the following files would be overwritten by merge:
+> 	...
+> Please commit your changes or stash them before you merge.
+Aborting
+```
+
+to override this, you can do
+```console
+git reset origin/main --hard
+```
+where `main` is replaced by the name of the branch you want to be on.  
+WARNING: This will overwrite any conflicting files.
