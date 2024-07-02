@@ -1,6 +1,6 @@
 ## Initializing the turbopi-root git repository on the Pi
 From [StackOverflow](https://stackoverflow.com/a/18999726/2712730):
-```cmd
+```console
 git init
 git remote add origin PATH/TO/REPO
 git fetch
@@ -11,7 +11,7 @@ git checkout -t origin/main
 Also, --hard will not stage the changes made to the repo. If any files managed by git already existed, they will be overwritten with the repository's version.
 
 To install caspyan, you can run:  
-```cmd
+```console
 git submodule update --init --recursive
 ```
 You will need my Personal Access Token (PAT) to download caspyan.
