@@ -1,4 +1,5 @@
 While it's possible to move files to and from a single TurboPi without going through git (see this guide), doing so for multiple robots can be tedious and error-prone. Instead, we use git to synchronize the state of the home directory. 
+Git syncing requires the pi to be connected to the internet. We have a guide for how to connect it to the lab router here: [[Disabling HiWonder TurboPi WiFi Access Point]]
 
 
 ## Initializing the turbopi-root git repository on the Pi
