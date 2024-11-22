@@ -9,13 +9,19 @@ You can find out if it's been setup already with `git remote -v`. If it's setup,
 From [StackOverflow](https://stackoverflow.com/a/18999726/2712730):
 ```console
 git init
-git remote add origin https://github.com/GMU-ASRC/GMU-ASRC.git
+git remote add origin https://github.com/GMU-ASRC/turbopi-root.git
 git fetch
 git reset origin/main --hard
 git checkout -t origin/main
 ```  
 NOTE: -t will set the upstream branch for you, if that is what you want, and it usually is.  
 Also, --hard will not stage the changes made to the repo. If any files managed by git already existed, **they will be overwritten** with the repository's version.
+
+To suppress the pull warning message, set the default pull merge method. We want it to warn you if there's a merge conflict, so run:  
+```console
+git config pull.ff only
+```  
+which only allows fast-forwards.
 
 To install caspyan, you can run:  
 ```console
