@@ -49,7 +49,7 @@ We have extensively tweaked the software experience to better suit our needs. He
 
 * [[Connect the Pi to a local WiFi/router|Disabling HiWonder TurboPi WiFi Access Point]]
 * [[Make the on-board buttons more useful|Making the TurboPi buttons work]]
-* [[Manage the home `~` directory via Git|Turbopi Git Syncing]]
+* [[Manage the home directory via Git|Turbopi Git Syncing]]
 * Expand the system drive to get more space, set the language to `en-US` English, set the system time, and more.
 * Install other nice utilities like `aptitude`, `ncdu`, `zoxide`, `pyenv` (for Python >3.9) and more.
 
