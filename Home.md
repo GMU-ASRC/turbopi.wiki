@@ -1,11 +1,15 @@
-Welcome to the GMU-ASRC wiki!
+## Manufacturer Resources:  
+[Assembly Guide](https://drive.google.com/drive/folders/1x5IXJTTF_mz3FnN-iiRB4MxgKbYnIj25?usp=sharing)  
+[Source Code + System Image](https://drive.google.com/drive/folders/1Y9FdmRe_h6JPQ0ggJe8bi1GDT4IsESSV?usp=sharing)  
+[Assembly Video](https://www.youtube.com/playlist?list=PLFbzd0m6AcmLzo53o2Tsa20BS350rWGMj)  
+[App links](https://www.hiwonder.com.cn/download/foreignSofts?get_app=1) | [iOS direct link](https://apps.apple.com/cn/app/wonderpi/id1477946178) |  [Android direct link](https://play.google.com/store/apps/details?id=com.Wonder.Pi)  
 
-## General Info
-* Coming Soon™
+## Other resources
+* [**VNC Viewer by RealVNC**](https://www.realvnc.com/en/connect/download/viewer/)
 
-## Robot-Specific pages
-For information on a specific robot, click one of the links below.
-* [[HiWonder TurboPi]]
-* [[Edison Robot v3]]
-* [GMU Flockbots (2021)](https://cs.gmu.edu/~eclab/projects/robots/flockbots/pmwiki.php)
-* [[ELECFREAKS Cutebot]]
+## How-to guides:
+
+* [[Switching from Direct Connection mode to Centralized Router/AP Mode|Disabling HiWonder TurboPi WiFi Access Point]]
+* [[Moving files to the TurboPi]]
+* [[The buttons on the board|Making the TurboPi buttons work]]
+* [[Configuring Camera and Servos]]
