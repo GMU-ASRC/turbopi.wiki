@@ -44,7 +44,9 @@ In typical development, you have a local repository of files called the working 
 > 1. **Do NOT** push code from the TurboPis.
 > 2. Assume any un-pushed code or changes (i.e. not uploaded to GitHub) on the TurboPis will be **overwritten** by someone else when they use it.
 
-# Pushing code from GitHub to a robot
+# Pulling code from GitHub to a robot
+
+To get code from GitHub to a robot, you'll need to type commands into a terminal on the TurboPi. See [[Connecting via SSH|Connecting to the TurboPi#Connecting-via-ssh]] for how to get an SSH terminal connected to the TurboPi. Or, you can [[connect via VNC|Connecting to the TurboPi#Connecting-via-vnc]] or attach a monitor to the robot and open a terminal window on the Pi itself.
 
 To move to a different branch, run
 ```console
@@ -58,7 +60,7 @@ where `main` is the name of the branch you want to be on.
 > [!TIP]
 > If git complains that `pull`ing would overwrite local changes, you can try forcing it: <code>git switch <kbd>BRANCH TO SWITCH TO</kbd> --force</code>. Obviously, this will overwrite any uncommitted and unpushed changes on the Turbopi.
 
-To update the Pi with code from Github, first run
+To update the Pi with code from Github, first make sure you're on the right branch, then
 ```console
 git pull
 ```
