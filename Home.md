@@ -5,7 +5,15 @@
 [App links](https://www.hiwonder.com.cn/download/foreignSofts?get_app=1) | [iOS direct link](https://apps.apple.com/cn/app/wonderpi/id1477946178) |  [Android direct link](https://play.google.com/store/apps/details?id=com.Wonder.Pi)  
 
 ## Other resources
-* [**VNC Viewer by RealVNC**](https://www.realvnc.com/en/connect/download/viewer/)
+Mac: `Finder`>`Go`>`Connect to Server`, then connect with protocol prefix: `vnc://<turbopi address>`
+* [UltraVNC Viewer](https://uvnc.com/)
+  * Windows: `winget install ultravnc`
+* [Gnome-Connections](https://apps.gnome.org/Connections/)
+  * Ubuntu: `sudo apt install gnome-connections`
+* TigerVNC
+  * Ubuntu: `sudo apt install tigervnc`
+* TightVNC Viewer
+* ~~[**VNC Viewer by RealVNC**](https://www.realvnc.com/en/connect/download/viewer/)~~ We no longer recommend RealVNC Viewer; they ruined their product by requiring sign-in.
 
 ## How-to guides:
 
