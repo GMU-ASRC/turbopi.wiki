@@ -6,7 +6,7 @@
 
 ## Quick Software Links
 ### Remote Desktop
-Mac: `Finder`>`Go`>`Connect to Server`, then connect with protocol prefix: `vnc://<turbopi address or ip>`
+* MacOS: `Finder`>`Go`>`Connect to Server`, then connect with protocol prefix: `vnc://<turbopi address or ip>`
 * [UltraVNC Viewer](https://uvnc.com/)
   * Windows: `winget install ultravnc`
 * [Gnome-Connections](https://apps.gnome.org/Connections/)
