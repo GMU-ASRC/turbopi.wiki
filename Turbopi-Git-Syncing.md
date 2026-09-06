@@ -1,8 +1,8 @@
-While it's possible to move files to and from a single TurboPi without going through git (see this guide), doing so for multiple robots can be tedious and error-prone. Instead, we use git to synchronize the state of the home directory. 
+While it's possible to move files to and from a single TurboPi without going through git, doing so for multiple robots can be tedious and error-prone. Instead, we use git to synchronize the state of the home directory. 
 Git syncing requires the pi to be connected to the internet. We have a guide for how to connect it to the lab router here: [[Disabling HiWonder TurboPi WiFi Access Point]]
 
 
-## Initializing the turbopi-root git repository on the Pi
+# Initializing the turbopi-root git repository on the Pi
 Before we can sync the home directory, we need to initialize git for the first time.  
 You can find out if it's been setup already with `git remote -v`. If it's setup, it'll show you the URL where it came from.
 
@@ -29,14 +29,34 @@ git submodule update --init --recursive
 ```
 You will need @kzhu4's Personal Access Token (PAT) to download caspyan.
 
-## Updating code from Github
+# Pushing code from your computer to a robot
+
+This is outside the scope of this wiki, sorry. There are lots of [resources online for learning how to use git](https://git-scm.com/learn), and what `git` even is. But a quick summary:
+
+Git is version control software, which lets you see past versions of the code, store multiple versions of the codebase (branches) which can be developed separately and combined later, and upload and download changes to the code from computer to computer.
+
+Git is "local first", which means that it's designed to work even if you have no internet. You do most things on your computer first, and only move information between your computer and the internet on demand, with certain commands like `git fetch`/`git pull`/`git clone` downloading information from the web, and `git push` to push code from your local repository of files to the web.
+
+In typical development, you have a local repository of files called the working tree. You make a branch, make changes to the files on your computer, and then make a snapshot of the current state of your working tree by `git commit`ting your changes to a branch. Then, you can `git push` these changes to send these files to the internet for safe-keeping and for others to download with `git fetch` and `git pull`. When other people make changes, you'll be able to merge them together with yours with `git pull`, resolve any merge conflicts on your computer, and then upload the merged version again.
+
+> [!CAUTION]
+> We have two big rules for code on the TurboPis:
+> 1. **Do NOT** push code from the TurboPis.
+> 2. Assume any un-pushed code or changes (i.e. not uploaded to GitHub) on the TurboPis will be **overwritten** by someone else when they use it.
+
+# Pushing code from GitHub to a robot
 
 To move to a different branch, run
 ```console
-git fetch --all
 git switch main
 ```
 where `main` is the name of the branch you want to be on.
+
+> [!Important]
+> If you're trying to switch to a branch that you've just created but never used on a particular TurboPi before, you may need to `git fetch` first which will make git go online to find out what new branches and changes were made. Remember, git is local first!
+
+> [!TIP]
+> If git complains that `pull`ing would overwrite local changes, you can try forcing it: <code>git switch <kbd>BRANCH TO SWITCH TO</kbd> --force</code>. Obviously, this will overwrite any uncommitted and unpushed changes on the Turbopi.
 
 To update the Pi with code from Github, first run
 ```console
@@ -52,8 +72,8 @@ If someone has changed a git-managed file, you will see this:
 ```
 
 to override this, you can do
-```console
-git reset origin/main --hard
-```
-where `main` is replaced by the name of the branch you want to be on.  
-WARNING: This will overwrite any conflicting files.
+<pre><code class="console">git reset origin/<kbd>main</kbd> --hard</code></pre>
+
+where <kbd>main</kbd> is replaced by the name of the branch you want to be on.
+> [!WARNING]
+> A `--hard` reset may overwrite any conflicting files.
