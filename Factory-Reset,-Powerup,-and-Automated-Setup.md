@@ -6,7 +6,7 @@ To re-flash the TurboPi, you'll need:
   * You can find the system images on Hiwonder's Google Drive. There's a link to that on the [[Home]] page of this wiki.
 * Software to flash it
   * We recommend BalenaEtcher for most users on Windows, MacOS, and Ubuntu.
-  * If you're on a different Linux distro, you may want to find another way to <kbd><samp> Write a bootable iso to USB </samp> (name of your distro here) </kbd>
+  * If you're on a different Linux distro, you may want to find another way to write a bootable iso to USB (name of your distro here)
 * A microSD reader/writer
   * There are 2 fast USB A/USB C microSD writers available for use in the lab.
 * Access to the microSD card slot on the Pi
